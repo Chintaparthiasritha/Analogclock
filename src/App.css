@@ -1,0 +1,103 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  background-color: #fff;
+  border: 10px solid #333;
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.clock .center {
+  width: 20px;
+  height: 20px;
+  background-color: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.clock .hand {
+  width: 50%;
+  height: 6px;
+  background-color: #333;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: 100%;
+  transform: translate(-50%, -50%) rotate(90deg);
+  border-radius: 4px;
+}
+
+.clock .hour {
+  height: 8px;
+  width: 30%;
+  background-color: #333;
+  z-index: 9;
+}
+
+.clock .minute {
+  height: 6px;
+  width: 40%;
+  background-color: #666;
+  z-index: 8;
+}
+
+.clock .second {
+  height: 4px;
+  width: 45%;
+  background-color: #e74c3c;
+  z-index: 7;
+}
+
+.clock .numbers {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+.clock .number {
+  position: absolute;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.clock .number:nth-child(1) {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.clock .number:nth-child(2) {
+  top: 50%;
+  left: 90%;
+  transform: translateY(-50%);
+}
+
+.clock .number:nth-child(3) {
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -100%);
+}
+
+.clock .number:nth-child(4) {
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+}
